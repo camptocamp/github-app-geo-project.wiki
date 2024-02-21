@@ -9,7 +9,7 @@ This file will configure:
 
 One advantage of this file is that we can use environment variables.
 
-## `/etc/github-app-geo-project/configurations.yaml`
+## `/etc/ghci/configurations.yaml`
 
 In this file, we can configure the profiles and some other little things
 
