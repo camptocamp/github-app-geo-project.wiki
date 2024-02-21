@@ -5,7 +5,7 @@ To create a module you should implement the interface `github_app_geo_project.mo
 Then provide it as a `ghci.module` [entry point](https://packaging.python.org/en/latest/specifications/entry-points/), if you use Poetry with something like:
 ```toml
 [tool.poetry.plugins."ghci.module"]
-main = "github_app_geo_project.module.changelog:Changelog"
+changelog = "github_app_geo_project.module.changelog:Changelog"
 ```
 
 ## Use
