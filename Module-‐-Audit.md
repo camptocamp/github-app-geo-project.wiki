@@ -10,4 +10,6 @@ Currently, the module checks the CVE on the dependency, he didn't check the code
 
 The result will be put in the dashboard issue.
 
-This module will get the stabilization branch from the [`SECURITY.md`](https://github.com/camptocamp/c2cciutils/wiki/SECURITY.md) file
+This module will get the stabilization branch from the [`SECURITY.md`](https://github.com/camptocamp/c2cciutils/wiki/SECURITY.md) file.
+
+[Configuration reference](https://github.com/camptocamp/github-app-geo-project/blob/master/AUDIT-CONFIG.md).
