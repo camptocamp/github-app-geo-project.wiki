@@ -12,3 +12,8 @@ profile: <the wanted profile>
   <module_configuration>
 ```
 
+You can also get some information on the application page:
+https://geoservices.camptocamp.com/github/ or
+https://geoservices-int.camptocamp.com/github/
+
+And you also will have some information for each repository on the path: `/project/<owner>/<repository>`.
