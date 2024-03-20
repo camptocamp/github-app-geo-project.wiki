@@ -68,3 +68,5 @@ class MyModule(Module[dict]):
           return dashboard.to_string()
        return None
 ```
+
+In this example, we use the object `DashboardIssue` to parse and format the issue data, but this can be done as you want.
