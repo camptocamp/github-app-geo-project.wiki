@@ -30,6 +30,12 @@ class MyModule(Module[dict]):
     def documentation_url(self) -> str:
        return "http://example.com/documentation"
 
+    def get_json_schema(self) -> JsonDict:
+       """The schema is used to provide a combined schema for the project configuration"""
+
+    def get_github_application_permissions(self) -> GitHubApplicationPermissions:
+       """Provids the permissons end events required by the module, this is used to verify that the application has enought right"""
+
     def get_actions(self, context: GetActionContext) -> list[Action]:
        """This function will "convert" the webhool call and the command line events into a job to fill the queue"""
        return [...]
@@ -40,12 +46,6 @@ class MyModule(Module[dict]):
 
     def cleanup(self, context: CleanupContext) -> None:
        """Optional, called if the module is disable by configuration"""
-
-    def get_json_schema(self) -> JsonDict:
-       """The schema is used to provide a combined schema for the project configuration"""
-
-    def get_github_application_permissions(self) -> GitHubApplicationPermissions:
-       """Provids the permissons end events required by the module"""
 ```
 
 ## Working with issue dashboard
