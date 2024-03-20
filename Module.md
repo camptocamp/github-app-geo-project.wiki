@@ -17,7 +17,7 @@ Then some configuration should be added in the application configuration profile
 ## Module base
 
 ```python
-from github_app_geo_project.module import Module, utils
+from github_app_geo_project.module import Module, ProcessOutput, utils
 
 class MyModule(Module[dict]):
 
@@ -40,7 +40,7 @@ class MyModule(Module[dict]):
        """This function will "convert" the webhool call and the command line events into a job to fill the queue"""
        return [...]
 
-    def process(self, context: ProcessContext[T]) -> str | None:
+    def process(self, context: ProcessContext[T]) -> ProcessOutput | None:
        """This function will process the job"""
        return None
 
@@ -50,16 +50,21 @@ class MyModule(Module[dict]):
 
 ## Working with issue dashboard
 
-The module can interact with his own part of the dashboard, for that, you should write something like:
+The module can interact with its own part of the dashboard, for that, you should write something like:
 
 ```python
-from github_app_geo_project.module import Module, utils
+from github_app_geo_project.module import Module, ProcessOutput, utils
 
 class MyModule(Module[dict]):
     def required_issue_dashboard(self) -> bool:
        return True
 
-    def process(self, context: ProcessContext[dict]) -> Optional[str]:
+    def get_actions(self, context: GetActionContext) -> list[Action]:
+       """This function will "convert" the webhool call and the command line events into a job to fill the queue"""
+       # TODO
+       return [...]
+
+    def process(self, context: ProcessContext[dict]) -> ProcessOutput | None:
        dashboard = utils.DashboardIssue(context.issue_data)
        todo = dashboard.is_checked('<name>')
        if todo:
@@ -70,3 +75,35 @@ class MyModule(Module[dict]):
 ```
 
 In this example, we use the object `DashboardIssue` to parse and format the issue data, but this can be done as you want.
+
+## Transversal dashboard
+
+A module can create a transversal dashboard accessible to admin users.
+
+Example of module:
+
+```python
+from github_app_geo_project.module import Module, ProcessOutput, utils
+
+class MyModule(Module[dict]):
+    def process(self, context: ProcessContext[dict]) -> ProcessOutput | None:
+       trasversal_status = context.trasversal_status
+       trasversal_status['toto'] = 'titi'
+       return ProcessOutput(trasversal_status=trasversal_status)
+
+    def has_transversal_dashboard(self) -> bool:
+        """Return True if the module has a transversal dashboard."""
+        return True
+
+    def get_transversal_dashboard(self, context: TransversalDashboardContext) -> TransversalDashboardOutput:
+        """Get the transversal dashboard content."""
+        return TransversalDashboardOutput(
+            renderer="github_app_geo_project:module/tests/dashboard.html",
+            data={
+                # Content with HTML tag to see if they are escaped
+                "content": context.trasversal_status,
+            },)
+
+
+```
+
