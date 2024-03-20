@@ -10,7 +10,12 @@ Currently, the module checks the CVE on the dependency, he didn't check the code
 
 The result will be put in the dashboard issue.
 
-Other files used by the module:
+### Events
+
+This module will be triggered by the `daily` event.
+
+### Other files used by the module
+
 - [`SECURITY.md`](https://github.com/camptocamp/c2cciutils/wiki/SECURITY.md) from the default branch to get the stabilization branches.
 - `.tools-version` on the stabilization branch to get the used minor Python version.
 - `.github/ghci.yaml` on the stabilization branch to get some branch-specific configuration.
