@@ -14,6 +14,40 @@ To use it, it should be adder in the application module, in the `production.ini`
 
 Then some configuration should be added in the application configuration profiles or in the repositories in the configuration file, using the main key as the module entrypoint name.
 
+## Module base
+
+```python
+from github_app_geo_project.module import Module, utils
+
+class MyModule(Module[dict]):
+
+    def title(self) -> str:
+       return "My title"
+
+    def description(self) -> str:
+       return "My description"
+
+    def documentation_url(self) -> str:
+       return "http://example.com/documentation"
+
+    def get_actions(self, context: GetActionContext) -> list[Action]:
+       """This function will "convert" the webhool call and the command line events into a job to fill the queue"""
+       return [...]
+
+    def process(self, context: ProcessContext[T]) -> str | None:
+       """This function will process the job"""
+       return None
+
+    def cleanup(self, context: CleanupContext) -> None:
+       """Optional, called if the module is disable by configuration"""
+
+    def get_json_schema(self) -> JsonDict:
+       """The schema is used to provide a combined schema for the project configuration"""
+
+    def get_github_application_permissions(self) -> GitHubApplicationPermissions:
+       """Provids the permissons end events required by the module"""
+```
+
 ## Working with issue dashboard
 
 The module can interact with his own part of the dashboard, for that, you should write something like:
@@ -22,8 +56,8 @@ The module can interact with his own part of the dashboard, for that, you should
 from github_app_geo_project.module import Module, utils
 
 class MyModule(Module[dict]):
-  def required_issue_dashboard(self) -> bool:
-    return True
+    def required_issue_dashboard(self) -> bool:
+       return True
 
     def process(self, context: ProcessContext[dict]) -> Optional[str]:
        dashboard = utils.DashboardIssue(context.issue_data)
