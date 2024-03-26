@@ -38,11 +38,24 @@ class MyModule(Module[dict]):
 
     def get_actions(self, context: GetActionContext) -> list[Action]:
        """This function will "convert" the webhool call and the command line events into a job to fill the queue"""
-       return [...]
+       actions = []
+       old_check = module_utils.DashboardIssue(context.event_data.get("old_data", ""))
+       new_check = module_utils.DashboardIssue(context.event_data.get("new_data", ""))
+       if not old_check.is_checked("my-check") and new_check.is_checked("my-check"):
+           actions.append(module.Action(priority=module.PRIORITY_DASHBOARD, data={"type": "ny-check")
+
+       return actions
 
     def process(self, context: ProcessContext[T]) -> ProcessOutput | None:
        """This function will process the job"""
-       return None
+       issue_check = module_utils.DashboardIssue(context.issue_data)
+       issue_check.add_check("my-check", "My description", False)
+
+       if context.module_data["type"] == "my-check":
+           ...
+           issue_check.set_check("my-check", False)
+
+       return module.ProcessOutput(dashboard=issue_check.get_output())
 
     def cleanup(self, context: CleanupContext) -> None:
        """Optional, called if the module is disable by configuration"""
