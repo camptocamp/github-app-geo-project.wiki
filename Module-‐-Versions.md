@@ -1,0 +1,1 @@
+Module that collects the dependencies used by a module and displays the reverse dependencies in the dashboard.
