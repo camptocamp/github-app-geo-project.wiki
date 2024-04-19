@@ -12,6 +12,6 @@ profile: <the wanted profile>
   <module_configuration>
 ```
 
-You can also get some information on the main server page,
+You can also get some information on the main server page.
 
 And you also will have some information for each repository on the URL: `<server>/project/<owner>/<repository>`.
