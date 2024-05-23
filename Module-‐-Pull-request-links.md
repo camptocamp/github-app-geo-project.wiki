@@ -20,4 +20,4 @@ content:
       - issue    
 ```
 
-[Configuration reference](https://github.com/camptocamp/github-app-geo-project/blob/master/PULL-REQUEST-LINKS-CONFIG.md).
+[Configuration referance](https://github.com/camptocamp/github-app-geo-project/blob/master/PULL-REQUEST-LINKS-CONFIG.md).
