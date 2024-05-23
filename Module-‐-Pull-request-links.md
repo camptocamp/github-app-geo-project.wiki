@@ -17,8 +17,7 @@ content:
     url: https://jira.camptocamp.com/browse/{project}-{issue}
     requires:
       - project
-      - issue
-    
+      - issue    
 ```
 
 [Configuration reference](https://github.com/camptocamp/github-app-geo-project/blob/master/PULL-REQUEST-LINKS-CONFIG.md).
