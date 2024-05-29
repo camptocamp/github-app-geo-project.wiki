@@ -1,0 +1,1 @@
+Create a transversal dashboard with all the failing workflows.
