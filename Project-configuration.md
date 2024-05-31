@@ -19,5 +19,5 @@ And you also will have some information for each repository on the URL: `<server
 If branches other than the default one are in production, you should add a [SECURITY.md](https://github.com/camptocamp/c2cciutils/wiki/SECURITY.md) file.
 
 This application is made to work well with:
-- [pre-commit](https://github.com/camptocamp/c2cciutils/wiki/Pre%E2%80%90commit-integration)
-- [Renovate](https://github.com/camptocamp/c2cciutils/wiki/Renovate-integration)
+- [pre-commit](https://github.com/camptocamp/c2cciutils/wiki/Pre%E2%80%90commit-integration).
+- [Renovate](https://github.com/camptocamp/c2cciutils/wiki/Renovate-integration).
