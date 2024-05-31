@@ -1,1 +1,0 @@
-When a workflow failed, see if there is an attached artifact with a name that ends with `.patch`, and try to apply it on the banch. in a new commit.
