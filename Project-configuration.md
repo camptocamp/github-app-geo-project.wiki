@@ -12,6 +12,12 @@ profile: <the wanted profile>
   <module_configuration>
 ```
 
-You can also get some information on the main server page.
+You can also get some information related to the installed modules on the main server page.
 
 And you also will have some information for each repository on the URL: `<server>/project/<owner>/<repository>`.
+
+If branches other than the default one are in production, you should add a [SECURITY.md](https://github.com/camptocamp/c2cciutils/wiki/SECURITY.md) file.
+
+This application is made to work well with:
+- [pre-commit](https://github.com/camptocamp/c2cciutils/wiki/Pre%E2%80%90commit-integration)
+- [Renovate](https://github.com/camptocamp/c2cciutils/wiki/Renovate-integration)
