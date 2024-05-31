@@ -1,4 +1,4 @@
-Module that apply the patch on the pull request.
+When a workflow failed, see if there is an attached artifact with a name that ends with `.patch`, and try to apply it on the branch, in a new commit.
 
 Usage in the workflow:
 ```yaml
