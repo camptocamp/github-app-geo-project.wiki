@@ -4,4 +4,8 @@ It uses the [`SECURITY.md`](https://github.com/camptocamp/c2cciutils/wiki/SECURI
 
 It uses [Renovate](https://github.com/camptocamp/c2cciutils/wiki/Renovate-integration) to find the dependencies.
 
+It also uses the [`ci/config.yaml`](https://github.com/camptocamp/c2cciutils/blob/master/config.md) to get to published Docker images and tag.
+
+And also read the standard `package.json`, `pyproject.toml` and `setup.py` to get the packages names.
+
 [Configuration reference](https://github.com/camptocamp/github-app-geo-project/blob/master/VERSIONS-CONFIG.md).
