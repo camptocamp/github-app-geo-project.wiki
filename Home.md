@@ -13,21 +13,21 @@ The application is structured with modules.
 
 Index:
 - Application:
-  - [Configuration](https://github.com/camptocamp/github-app-geo-project/wiki/Application-configuration)
-  - [GitHub Application](https://github.com/camptocamp/github-app-geo-project/wiki/GitHub-Application)
+  - [Configuration](https://github.com/camptocamp/github-app-geo-project/wiki/Application-configuration).
+  - [GitHub Application](https://github.com/camptocamp/github-app-geo-project/wiki/GitHub-Application).
 - Project:
-  - [Configuration](https://github.com/camptocamp/github-app-geo-project/wiki/Project-configuration)
-  - [Configuration int](https://github.com/camptocamp/github-app-geo-project/wiki/Project-configuration-int)
+  - [Configuration](https://github.com/camptocamp/github-app-geo-project/wiki/Project-configuration).
+  - [Configuration int](https://github.com/camptocamp/github-app-geo-project/wiki/Project-configuration-int).
 - Modules:
-  - [Audit](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Audit)
-  - [Auto review merge close](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Auto-review-merge-close)
-  - [Changelog](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Changelog)
-  - [Delete Old Workflow Job](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Delete-Old-Workflow-Job)
-  - [Patch](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Patch)
-  - [Pull request checks](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Pull-request-checks)
-  - [Pull request links](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Pull-request-links)
-  - [Versions](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Versions)
-  - [Workflow](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Workflow)
+  - [Audit](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Audit).
+  - [Auto review merge close](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Auto-review-merge-close).
+  - [Changelog](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Changelog).
+  - [Delete Old Workflow Job](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Delete-Old-Workflow-Job).
+  - [Patch](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Patch).
+  - [Pull request checks](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Pull-request-checks).
+  - [Pull request links](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Pull-request-links).
+  - [Versions](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Versions).
+  - [Workflow](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Workflow).
 - Developement:
-  - [Module](https://github.com/camptocamp/github-app-geo-project/wiki/Module)
+  - [Module](https://github.com/camptocamp/github-app-geo-project/wiki/Module).
 
