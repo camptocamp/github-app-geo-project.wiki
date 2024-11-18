@@ -28,6 +28,7 @@ Index:
   - [Pull request links](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Pull-request-links).
   - [Versions](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Versions).
   - [Workflow](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Workflow).
+  - [Publish Dispatch](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Dispatch-Publish).
 - Developement:
   - [Module](https://github.com/camptocamp/github-app-geo-project/wiki/Module).
 
