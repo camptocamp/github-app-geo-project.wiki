@@ -1,0 +1,1 @@
+Module used to dispatch publishing events
