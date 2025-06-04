@@ -30,27 +30,8 @@ jobs:
         if: failure()
 ```
 
-### Configuration Options
-
-You can configure the patch module using the `.github/ghci.yaml` file or a similar configuration file. Example options include:
-
-- `patch.enabled`: Enable or disable the patch module (default: `true`)
-- `patch.commit_message`: Template for the commit message when applying a patch (default: use artifact name)
-- `patch.apply_on`: Specify which workflow failures should trigger patch application (e.g., all, specific jobs)
-
-### Example Configuration
-
-```yaml
-patch:
-  enabled: true
-  commit_message: "Apply CI patch: {artifact_name}"
-  apply_on: ["test", "lint"]
-```
-
 ### Usage Notes
 
 - Ensure the workflow produces a valid `.patch` file as an artifact on failure.
 - The module will only attempt to apply patches if the artifact is present and can be cleanly applied.
 - Review the resulting commit to ensure the patch does not introduce unintended changes.
-
-[Configuration reference](https://github.com/camptocamp/github-app-geo-project/blob/master/PATCH-CONFIG.md).
