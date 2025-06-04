@@ -16,26 +16,11 @@ The clean module is typically triggered when a feature branch is deleted or merg
 
 ### Configuration Options
 
-You can configure the clean module using the `.github/ghci.yaml` file or a similar configuration file. Example options include:
+You can configure the clean module using the `.github/ghci.yaml` file.
 
-- `clean.enabled`: Enable or disable the clean module (default: `true`)
-- `clean.docker`: Enable or disable Docker image cleanup (default: `true`)
-- `clean.ghpages`: Enable or disable gh-pages folder cleanup (default: `true`)
-- `clean.branch_pattern`: Pattern to match feature branches for cleanup (default: `feature/*`)
-
-### Example Configuration
-
-```yaml
-clean:
-  enabled: true
-  docker: true
-  ghpages: true
-  branch_pattern: "feature/*"
-```
+[Configuration reference](https://github.com/camptocamp/github-app-geo-project/blob/master/CLEAN-CONFIG.md).
 
 ### Usage Notes
 
 - Make sure you have the necessary permissions to delete Docker images and update the `gh-pages` branch.
 - Review the configuration to avoid accidental deletion of important resources.
-
-[Configuration reference](https://github.com/camptocamp/github-app-geo-project/blob/master/CLEAN-CONFIG.md).
