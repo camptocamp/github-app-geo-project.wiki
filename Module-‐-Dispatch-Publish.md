@@ -9,31 +9,37 @@ This module automates the dispatching of publishing events created by [`tag-publ
 
 ### Configuration Options
 
-The configuration for this module should be provided in the `DISPATCH_PUBLISH_CONFIG` environment variable. Example options include:
+The configuration for this module should be provided in the `DISPATCH_PUBLISH_CONFIG` environment variable as a json witch list the destination repositories with:
 
-- `repositories`: A list of Argo CD repositories to dispatch events to.
-- `event_types`: Types of events to dispatch (e.g., `tag`, `release`).
-- `retry_policy`: Policy for retrying failed dispatches.
+- `destination_repository`: The repository to dispatch to.
+- `event_type`: The event type to dispatch.
+- `legacy`: Whether to transform the content to the legacy format (default: `False`).
+- `version_type`: The version type to dispatch (optional).
+- `package_type`: The package type to dispatch (optional).
+- `image_re`: The image regular expression to dispatch (default: `.*`).
 
 ### Example Configuration
 
-```yaml
-repositories:
-  - "repo1"
-  - "repo2"
-  - "repo3"
-event_types:
-  - "tag"
-  - "release"
-retry_policy:
-  max_retries: 3
-  delay: 5s
+```json
+{
+  "destinations": [
+    {
+      "destination_repository": "repo1",
+      "event_type": "tag",
+      "legacy": false,
+      "version_type": "semver",
+      "package_type": "docker",
+      "image_re": ".*"
+    },
+    {
+      "destination_repository": "repo2",
+      "event_type": "release",
+      "legacy": true
+    }
+  ]
+}
 ```
 
 ### Usage Notes
 
 - Ensure the `DISPATCH_PUBLISH_CONFIG` environment variable is correctly set and points to a valid configuration file.
-- Use the `retry_policy` option to handle transient errors during event dispatching.
-- Regularly review the configuration to ensure it aligns with your project's needs.
-
-[Configuration reference](https://github.com/camptocamp/github-app-geo-project/blob/master/DISPATCH-PUBLISH-CONFIG.md).
