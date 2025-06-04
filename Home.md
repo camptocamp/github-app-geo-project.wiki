@@ -19,16 +19,20 @@ Index:
   - [Configuration](https://github.com/camptocamp/github-app-geo-project/wiki/Project-configuration).
   - [Configuration int](https://github.com/camptocamp/github-app-geo-project/wiki/Project-configuration-int).
 - Modules:
-  - [Audit](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Audit).
-  - [Auto review merge close](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Auto-review-merge-close).
+  - [Backport](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Backport).
   - [Changelog](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Changelog).
-  - [Delete Old Workflow Job](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Delete-Old-Workflow-Job).
-  - [Patch](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Patch).
   - [Pull request checks](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Pull-request-checks).
   - [Pull request links](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Pull-request-links).
+  - [Patch](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Patch).
+  - [Outdated comments](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Outdated-comments).
+  - [Delete Old Workflow Job](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Delete-Old-Workflow-Job).
+  - [Clean](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Clean).
   - [Versions](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Versions).
   - [Workflow](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Workflow).
+  - [Audit](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Audit).
+  - [Auto review merge close](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Auto-review-merge-close).
   - [Publish Dispatch](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Dispatch-Publish).
-- Developement:
+  - [Webhook](https://github.com/camptocamp/github-app-geo-project/wiki/Module-%E2%80%90-Webhook).
+- Development:
   - [Module](https://github.com/camptocamp/github-app-geo-project/wiki/Module).
 
