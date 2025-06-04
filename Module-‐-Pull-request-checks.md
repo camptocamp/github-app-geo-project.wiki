@@ -15,24 +15,9 @@ The module is triggered during pull request events, such as creation, updates, o
 
 ### Configuration Options
 
-You can configure the pull request checks module using the `.github/ghci.yaml` file or a similar configuration file. Example options include:
+You can configure the pull request checks module using the `.github/ghci.yaml` file.
 
-- `pull_request_checks.enabled`: Enable or disable the module (default: `true`)
-- `pull_request_checks.title_checks`: Enable or disable title validation (default: `true`)
-- `pull_request_checks.body_checks`: Enable or disable body validation (default: `true`)
-- `pull_request_checks.commit_checks`: Enable or disable commit message validation (default: `true`)
-- `pull_request_checks.merge_commit_checks`: Enable or disable merge commit detection (default: `true`)
-
-### Example Configuration
-
-```yaml
-pull_request_checks:
-  enabled: true
-  title_checks: true
-  body_checks: true
-  commit_checks: true
-  merge_commit_checks: false
-```
+[Configuration reference](https://github.com/camptocamp/github-app-geo-project/blob/master/PULL-REQUEST-CHECKS-CONFIG.md).
 
 ### Usage Notes
 
@@ -40,4 +25,3 @@ pull_request_checks:
 - Use the configuration options to tailor the checks to your project's needs.
 - Review flagged issues to ensure they are valid before taking action.
 
-[Configuration reference](https://github.com/camptocamp/github-app-geo-project/blob/master/PULL-REQUEST-CHECKS-CONFIG.md).
