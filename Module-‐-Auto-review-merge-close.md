@@ -18,10 +18,9 @@ The module is typically triggered by pull request events (opened, updated, label
 
 ### Configuration Options
 
-You can configure the module using the `.github/ghci.yaml` file or a similar configuration file. Example options include:
+You can configure the module using the `.github/ghci.yaml` file.
 
-- `auto-*.enabled`: Enable or disable the auto module (default: `true`)
-- `auto-*.condition`: Condition(s) to select which pull requests are affected (e.g., label, author, branch pattern)
+[Configuration reference](https://github.com/camptocamp/github-app-geo-project/blob/master/AUTO-CONFIG.md).
 
 ### Example Configuration
 
@@ -29,9 +28,7 @@ You can configure the module using the `.github/ghci.yaml` file or a similar con
 auto-review:
   enabled: true
   condition:
-    label: "automerge"
-    author: "dependabot[bot]"
-    branch_pattern: "feature/*"
+    author: 'dependabot[bot]'
 ```
 
 ### Usage Notes
@@ -39,5 +36,3 @@ auto-review:
 - Ensure the GitHub App has the necessary permissions to review, merge, and close pull requests.
 - Use the `condition` option to avoid affecting unintended pull requests.
 - The auto review feature may not satisfy all required review checks due to GitHub limitations.
-
-[Configuration reference](https://github.com/camptocamp/github-app-geo-project/blob/master/AUTO-CONFIG.md).
