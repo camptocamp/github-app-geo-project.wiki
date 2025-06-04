@@ -9,7 +9,7 @@ This module automates the dispatching of publishing events created by [`tag-publ
 
 ### Configuration Options
 
-The configuration for this module should be provided in the `DISPATCH_PUBLISH_CONFIG` environment variable as a json witch list the destination repositories with:
+The configuration for this module should be provided in the `DISPATCH_PUBLISH_CONFIG` environment variable as a JSON which lists the destination repositories with:
 
 - `destination_repository`: The repository to dispatch to.
 - `event_type`: The event type to dispatch.
